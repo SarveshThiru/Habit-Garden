@@ -1,0 +1,6 @@
+{
+  "name": "Habit Garden",
+  "description": "A habit tracker where completed daily habits grow vibrant virtual plants, build streaks, unlock botanical wonders, and cultivate personal growth.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
